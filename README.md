@@ -6,8 +6,7 @@ Twenty spiking neurons, each wired to one note of a pentatonic scale. A wave of 
 
 ## Run it
 
-    pip install numpy matplotlib
-    python symphony.py
+[**Try it live →**](https://koushiki1122.github.io/spike-symphony/)
 
 Then open the generated `.wav` file.
 
